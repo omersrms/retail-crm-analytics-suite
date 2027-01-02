@@ -1,5 +1,7 @@
 # Retail & CRM Analytics Suite (SQL + Python + BI-Ready Outputs)
 
+[![Analytics Pipeline CI](https://github.com/omersrms/retail-crm-analytics-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/omersrms/retail-crm-analytics-suite/actions/workflows/ci.yml)
+
 An end-to-end commercial analytics showcase built on a **reproducible synthetic multi-store retail dataset**. It demonstrates how raw transactional, campaign, inventory, and receivables data are transformed into executive KPIs and BI-ready tables.
 
 > **Data Privacy Note:** All datasets in this repository are 100% synthetically generated with a fixed random seed (`seed=42`). No proprietary or confidential company data is used.
